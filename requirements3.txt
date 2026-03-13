@@ -1,0 +1,11 @@
+opencv-python
+mediapipe
+numpy
+torch
+torchvision
+pillow
+transformers
+keyboard
+sounddevice
+librosa
+soundfile
